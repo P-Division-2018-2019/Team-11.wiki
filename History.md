@@ -17,3 +17,5 @@ Musician and computer scientist David Cope has created a system of, oh, let's sa
 
 The Chuck E. Cheese band
 Okay, technically they're not a real band because they're just lip-syncing, but they do a great cover of "Don't You Forget About Me."
+
+https://www.cbcmusic.ca/posts/11227/the-9-coolest-and-creepiest-musical-robots
