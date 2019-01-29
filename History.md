@@ -12,4 +12,8 @@ Another violin-playing robot? Toyota – yes, the Tercel people – unveiled a g
 The drone orchestra
 When they're not delivering our packages or invading our airspace, drones can apparently play music. It may not be the popular interpretation of a robot, but this army of unmanned miniature helicopters uses their weight to play a medley of classic tunes on a bunch of custom instruments.
 
+Experiments in Musical Intelligence
+Musician and computer scientist David Cope has created a system of, oh, let's say algorithms, capable of analyzing the works of a composer and emulating their style, in order to compose new works. Here is a composition in the style of Bach, sung by humans, thankfully.
 
+The Chuck E. Cheese band
+Okay, technically they're not a real band because they're just lip-syncing, but they do a great cover of "Don't You Forget About Me."
