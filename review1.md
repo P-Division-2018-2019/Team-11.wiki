@@ -11,3 +11,5 @@
  |6|whether the musical bot should be  fully automated or controlled manually?|             
  |7|should the bot be portable or movable?|          
  |8|should the bot display the song while it is playing?|
+ |9|should the bot play pleasant or unpleasnt music?|
+ |10|what time period the bot should play the music?|
