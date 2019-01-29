@@ -1,5 +1,5 @@
 |sl.no|Objective|
 |-----|---------|
-|1|                      |   
-|2|                      |
-|3|                      |
+|1|The robot should be user friendly.                       |   
+|2|The robot should be cost effective.                      |
+|3|The robot should be fully automated.                      |
