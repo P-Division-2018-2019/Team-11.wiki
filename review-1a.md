@@ -59,3 +59,10 @@ Table :questions asked to the client
 |8|should the bot display the song while it is playing?|
 |9|should the bot play pleasant or unpleasant music?|
 |10|what time period the bot should play the music?|
+
+|sl.no|components or parts used|mechanism/working principle identified|links|
+|-----|------------------------|--------------------------------------|-----|
+|1|dc motors|----------------------------------------------------------|---|
+|2|arduino cable|--------------------------|-------------------------------|
+|3|IR sensor|------------------------------------|-------------------------|
+|4|breadboard|------------------|------------------------|
