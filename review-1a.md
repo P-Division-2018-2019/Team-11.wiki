@@ -97,11 +97,11 @@
 ### should be xylophone and battery backup should be appropriate.
 
 ## 1.7 Functions of the musical bot
-### ## 1.The bot can play only moderate tunes.
-### ## 2.The bot should be able to identify the keys of the instrument.
-### ## 3.To change the musical tune automatically.
-### ## 4.The movement of the arms of the bot should sync with the musical tune.
-### ## 5.The bot can play on tunes within a given frequency of the musical tune.
+###  1.The bot can play only moderate tunes.
+###  2.The bot should be able to identify the keys of the instrument.
+###  3.To change the musical tune automatically.
+###  4.The movement of the arms of the bot should sync with the musical tune.
+###  5.The bot can play on tunes within a given frequency of the musical tune.
 
 # Problem Definition
 ### Design a musical bot which should play only moderate tunes and should identify the proper
@@ -111,12 +111,12 @@
 
 ## 1.8 Pair-wise Comparison Chart(PCC)
 
- ### |user friendly|cost effective|fully automated|portable|total score|
-## ###  |-----|-------------|--------------|---------------|--------|-----------|
-###  |user friendly|***|1|1|3|
-###  |cost effective|0|***|1|1|2|
-###  |fully automated|0|0|***|1|2|
-###  |portable|0|0|1|***|1|
+ |user friendly|cost effective|fully automated|portable|total score|
+ |-------------|--------------|---------------|--------|-----------|
+ |user friendly|***|1|1|3|
+ |cost effective|0|***|1|1|2|
+ |fully automated|0|0|***|1|2|
+ |portable|0|0|1|***|1|
 
 ## # 1.9 Problem Definition(Objectives)
 ### Design an automated musical bot which should be user friendly and
