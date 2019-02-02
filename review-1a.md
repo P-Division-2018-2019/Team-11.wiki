@@ -1,17 +1,10 @@
 # 1 problem defination
 ## 1.1 Need Statement
-### For an upcoming event in KLETECH there is a need for robot which can play musical
-### instruments to entertain audience.
+### For an upcoming event in KLETECH there is a need for robot which can play musical instruments to entertain audience.
 
 # 1.2 Gathering Pertinent Information
 ## Origin:
-### Humans are constantly fascinated by music-playing robots. There is
-### something profoundly compelling about watching a mechanical being
-### imitate the art and skill of playing a musical instrument. The latest crazy
-### robot musical symphony comes in Automatica – a project that enlists
-### several industrial robots to form a giant mechanical orchestra, with
-### amazing and destructive results.
-### Given below are some of the existing solutions on musical bot.
+### Humans are constantly fascinated by music-playing robots. There is something profoundly compelling about watching a mechanical being imitate the art and skill of playing a musical instrument. The latest crazy robot musical symphony comes in Automatica – a project that enlists several industrial robots to form a giant mechanical orchestra, with amazing and destructive results. Given below are some of the existing solutions on musical bot.
 ### Squarepusher x Z-Machines
 ### In 2014, British musician Squarepusher teamed up with a group of
 ### Japanese robotics engineers who had developed Z-Machines, a band of
