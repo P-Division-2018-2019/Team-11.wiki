@@ -42,7 +42,7 @@
  |4|breadboard|------------------|------------------------|
 
 
- 1.4 list of objectives
+ ## 1.4 list of objectives
 
  |sl.no|objective|
  |-----|---------|
@@ -52,8 +52,7 @@
  |4|The robot should be portable|
 
 # Problem Definition
-### Design an automated musical bot which should be user friendly and
-### affordable and also it should be portable.
+### Design an automated musical bot which should be user friendly and affordable and also it should be portable.
 
 
 ## 1.6 Constraints to the need statement
@@ -63,12 +62,8 @@
 ### 4.Choice of instrument(Xylophone).
 ### 5.Weight of the bot(Within 1Kg).
 
-# Problem Definition
- ### Design an automated musical bot which should be user friendly and affordable and also it
-### should be portable and the cost of the bot should not exceed Rs. 5000 and should be
-### prepared within 4 months of time period and size of the bot should be around 40cm x 20cm
-### such that the weight of the bot should not exceed 1kg and the instrument played by
-### should be xylophone and battery backup should be appropriate.
+ ## Problem Definition
+ ### Design an automated musical bot which should be user friendly and affordable and also it should be portable and the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period and size of the bot should be around 40cm x 20cm such that the weight of the bot should not exceed 1kg and the instrument played by should be xylophone and battery backup should be appropriate.
 
 ## 1.7 Functions of the musical bot
 ###  1.The bot can play only moderate tunes.
