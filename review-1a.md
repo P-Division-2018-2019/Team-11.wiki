@@ -19,6 +19,9 @@
 ### When they are not delivering our packages or invading our airspace,drones can apparently play music. It may not be the popular interpretation of a robot, but this army of unmanned miniature helicopters uses their weight to play a medley of classic tunes on abunch of custom instruments.![]
 ### https://www.youtube.com/watch?v=Qlqe1DXnJKQ
 ### Xylophone Playing Bot
+
+![](https://images-na.ssl-images-amazon.com/images/I/61PXMwCUsQL._SX425_.jpg)
+
 ## 1.3 Questions asked to client / users for arriving at the objectives, functionsand constraints
 ### Table :questions asked to the client
  |q.no|questions|
