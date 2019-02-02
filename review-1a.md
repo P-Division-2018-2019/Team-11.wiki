@@ -82,12 +82,12 @@
 
  |             |user friendly|cost effective|fully automated|pleasant music|portable|total score|
  |-------------|-------------|--------------|---------------|---------------|-------|-----------|
- |user friendly|***|1|1|3|
- |cost effective|0|***|1|1|2|
- |fully automated|0|0|***|1|2|
+ |user friendly|***|1|1|1|1|4|
+ |cost effective|0|***|1|1|1|3|
+ |fully automated|0|0|***|1|1|2|
  |pleasant music|0|1|1|***|1|3|
- |portable|0|0|1|0|***|1|
+ |portable|0|0|0|0|***|0|
 
 ## # 1.9 Problem Definition(Objectives)
-### Design an automated musical bot which should be user friendly and affordable and also it should be portable so that the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period, size of the bot should be around 40cm x 20cm such that the weight of the bot should not exceed 1kg and the instrument played by the bot should be xylophone and battery backup should be appropriate. With all these objectives and constraints the bot shoul play only moderate tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronised with the musical tune such that the frequency should be in a particular range.
+### Design an automated musical bot which should be user friendly and should play pleasant music rather than unpleasant music and the bot should be affordable and also it should be portable so that the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period, size of the bot should be around 40cm x 20cm such that the weight of the bot should not exceed 1kg and the instrument played by the bot should be xylophone and battery backup should be appropriate. With all these objectives and constraints the bot shoul play only moderate tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronised with the musical tune such that the frequency should be in a particular range.
 
