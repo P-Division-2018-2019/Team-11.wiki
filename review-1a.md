@@ -104,10 +104,10 @@
 ###  5.The bot can play on tunes within a given frequency of the musical tune.
 
 # Problem Definition
-### Design a musical bot which should play only moderate tunes and should identify the proper
-### and definite keys of the instrument and change the musical tune automatically. The
-### movement of the arms of the bot should be synchronised with the musical tune such that
-### the frequency should be in a particular range.
+ Design a musical bot which should play only moderate tunes and should identify the proper
+ and definite keys of the instrument and change the musical tune automatically. The
+ movement of the arms of the bot should be synchronised with the musical tune such that
+ the frequency should be in a particular range.
 
 ## 1.8 Pair-wise Comparison Chart(PCC)
 
