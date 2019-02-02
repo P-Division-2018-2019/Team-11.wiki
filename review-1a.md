@@ -55,7 +55,7 @@
  |4|The robot should be portable|
 
 # Problem Definition
-### Design an automated musical bot which should be user friendly and affordable and also it should be portable.
+### Design an automated musical bot which should be user friendly and affordable and also should play pleasnt music rather than unpleasant music and it should be portable.
 
 
 ## 1.6 Constraints to the need statement
@@ -80,11 +80,12 @@
 
 ## 1.8 Pair-wise Comparison Chart(PCC)
 
- |user friendly|cost effective|fully automated|portable|total score|
- |-------------|--------------|---------------|--------|-----------|
+ |user friendly|cost effective|fully automated|pleasant music|portable|total score|
+ |-------------|--------------|---------------|--------------|--------|-----------|
  |user friendly|***|1|1|3|
  |cost effective|0|***|1|1|2|
  |fully automated|0|0|***|1|2|
+ |pleasant music|0|1|1|***|1|3|
  |portable|0|0|1|***|1|
 
 ## # 1.9 Problem Definition(Objectives)
