@@ -53,20 +53,21 @@
  |2|The robot should be user friendly|
  |3|The robot should be cost effective|
  |4|The robot should be portable|
+ |5|the size of the robot should be 40*25 cm|
 
 # Problem Definition
-### Design an automated musical bot which should be user friendly and affordable and also should play pleasnt music rather than unpleasant music and it should be portable.
+### Design an automated musical bot which should be user friendly and affordable and also should play pleasnt music rather than unpleasant music and it should be portable.the size of the bot should be around 40*25cm.
 
 
 ## 1.6 Constraints to the need statement
 ### 1.Cost of the musical bot (Rs.5000).
 ### 2.The bot should be ready within the stipulated time(within 4 months).
-### 3.Size of the musical bot(40cm x 25cm).
-### 4.Choice of instrument(Xylophone).
-### 5.Weight of the bot(Within 1Kg).
+### 3.Choice of instrument(Xylophone).
+### 4.Weight of the bot(Within 1Kg).
+### 5.the bot should work on ac supply.
 
  ## Problem Definition
- ### Design an automated musical bot which should be user friendly and affordable and also it should be portable and the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period and size of the bot should be around 40cm x 20cm such that the weight of the bot should not exceed 1kg and the instrument played by should be xylophone and battery backup should be appropriate.
+ ### Design an automated musical bot which should be user friendly and affordable and also it should be portable and the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period and the weight of the bot should not exceed 1kg and the instrument played by should be xylophone and battery backup should be appropriate.
 
 ## 1.7 Functions of the musical bot
 ###  1.The bot can play only moderate tunes.
