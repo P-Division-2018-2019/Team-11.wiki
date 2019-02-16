@@ -74,7 +74,8 @@
 ###  2.The bot should be able to identify the keys of the instrument.
 ###  3.To change the musical tune automatically.
 ###  4.The movement of the arms of the bot should sync with the musical tune.
-###  5.The bot can play on tunes within a given frequency of the musical tune.
+###  5.The bot should be able to hold the mallets.
+###  6.After the completion of the tune there should be an indication.
 
  ## Problem Definition
  ### Design a musical bot which should play only moderate tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronised with the musical tune such that the frequency should be in a particular range.
@@ -90,5 +91,6 @@
  |portable|0|0|0|0|***|0|
 
 ## # 1.9 Problem Definition(Objectives)
-### Design an automated musical bot which should be user friendly and should play pleasant music rather than unpleasant music and the bot should be affordable and also it should be portable so that the cost of the bot should not exceed Rs. 5000 and should be prepared within 4 months of time period, size of the bot should be around 40cm x 20cm such that the weight of the bot should not exceed 1kg and the instrument played by the bot should be xylophone and battery backup should be appropriate. With all these objectives and constraints the bot shoul play only moderate tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronised with the musical tune such that the frequency should be in a particular range.
+### Design an automated musical bot which should be user friendly and affordable and also it should be portable such that the cost of the bot should not exceed Rs. 5000. It should be prepared within 4 months of time period, size of the bot should be around 40cm x 20cm such that the weight of the bot should not exceed 1kg and the instrument played by the bot should be xylophone and battery backup should be appropriate. With all these objectives and constraints the bot should play only moderate tunes for about 1 min. The bot should play 2 tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronised with the musical tune and after the completion of tune there should be indication.
+
 
