@@ -6,4 +6,19 @@ Design an automated musical bot which should be user friendly and affordable and
 |Musical tune (entered by user)|Musical tune|
 |AC (electrical energy)|Sound energy|
 
+## Black box
+
+
+
+
+
+
+
+
+
+## Functions
+
+
+
+
 
