@@ -39,10 +39,10 @@
 
  |sl.no|components or parts used|mechanism/working principle identified|links|
  |-----|------------------------|--------------------------------------|-----|
- |1|dc motors|----------------------------------------------------------|---|
- |2|arduino cable|--------------------------|-------------------------------|
- |3|IR sensor|------------------------------------|-------------------------|
- |4|breadboard|------------------|------------------------|
+ |1|dc motors|Used for the movement of arms to play the Xylophone.|https://youtu.be/LAtPHANEfQo|
+ |2|arduino cable|Used to regulate the movement of the arms to generate a tune by Arduino programming.|https://youtu.be/dR3bDDbVw-s|
+ |3|IR sensor|Used to detect the key of the instrument to recognize the tune according to the program|https://youtu.be/hcuwsCzCljc|
+ |4|breadboard||https://www.youtube.com/watch?v=SVMKtyjULdk|
 
 
  ## 1.4 list of objectives
