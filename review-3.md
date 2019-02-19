@@ -46,5 +46,14 @@ Design 2:
 |portable|0|datum|
 |fully automated|0|datum|
 
+Design 3:
+
+|objective|given score|justification|
+|---------|-----------|-------------|
+|user friendly|0|It requires more manual interruption as it has 2 arms .so it is difficult to  synchronise|
+|cost effective|-|it is costly because it requires more motors and links|
+|portable|+|it can be carried everywhere but it is heavy due to 2 arms| 
+|fully automated|++|it is fully automated|
+
 
 
