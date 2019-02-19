@@ -69,3 +69,43 @@ Design 4:
 
 ![](https://user-images.githubusercontent.com/46956300/53032992-08452a00-3496-11e9-9af9-90fc649d0c5d.png)
 
+
+ Identified list of sub system.
+ 1. Accepting the type of tune by user
+ 2. Identification of keys
+ 3. Number of arms of the bot
+ 4. Holding of mallets
+ 5. Indication after the end of the tune
+
+
+
+                                           ## Interaction details:
+##  Material interactions: 
+ ### solids, liquids and gases that flow from one
+###  sub system to next.
+ ## Energy interactions:
+  ### energies that must be transmitted or shielded
+###  between sub systems.
+ ## Data interactions: 
+###  signals that must be processed from one sub
+###  system to the next.
+ ## Spatial interactions: 
+ ### geometrical dimensions, tolerances and
+###  constraints that must be maintained between the sub systems.
+
+
+                                      ## Subsystem 1
+
+|        |subsystem 2|subsystem 3|subsystem 4|
+|--------|-----------|-----------|-----------|
+|Material interaction        |             |          |         |
+|energy interaction  |           |             |          |
+|data interaction    |           |              |            |
+|spatial interaction            |           |            |           |
+
+
+
+
+
+
+
