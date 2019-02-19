@@ -24,7 +24,19 @@
 ### 5. After the completion of the tune there should be an indication.
 ### 6. The bot should be able to hold the mallet.
 
+function chart...
 
 
 
 
+
+
+
+
+|sub function|mean 1|mean 2|mean 3|
+|------------|------|------|------|
+|entering the type of tune(accepting)|bluetooth|manually|voice recognition|
+|identification of keys|IR sensor|colour detector|dimentional analysis|
+|number of arms|two arm bot|single arm bot|------|
+|holding of mallets|screws|end effect|clamps|
+|identification|beep|led|display|
