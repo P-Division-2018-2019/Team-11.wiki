@@ -25,11 +25,12 @@
 |- score|    |0|o|7|14|
 |total|    |47|0|9|2|
 
-The best concept selected is Design 1
+### The best concept selected is Design 1
 
 
-Justification
-Design 1:
+## Justification
+## Design 1:
+
 |objective|given score|justification|
 |---------|-----------|-------------|
 |user friendly|++|it requires less manual interruption|
@@ -37,7 +38,7 @@ Design 1:
 |portable|++|it can be carried anywhere|
 |fully automated|++|less manual operation as it is operated through bluetooth|
 
-Design 2:
+## Design 2:
 
 |objective|given score|justification|
 |---------|-----------|-------------|
@@ -46,7 +47,7 @@ Design 2:
 |portable|0|datum|
 |fully automated|0|datum|
 
-Design 3:
+## Design 3:
 
 |objective|given score|justification|
 |---------|-----------|-------------|
