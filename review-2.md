@@ -6,9 +6,7 @@
 |Musical tune (entered by user)|Musical tune|
 
 
-|AC (electrical energy)|Sound energy|
-
-## Black box 
+|AC (electrical energy)|Sound energy| 
 
 
 ![](https://user-images.githubusercontent.com/46956300/53014421-737b0600-346e-11e9-8d95-7a3bb3488421.png)
