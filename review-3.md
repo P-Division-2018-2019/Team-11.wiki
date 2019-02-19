@@ -31,14 +31,16 @@ The best concept selected is Design 1
 Justification
 Design 1:
 |objective|given score|justification|
+|---------|-----------|-------------|
 |user friendly|++|it requires less manual interruption|
 |cost effective|+|the cost is not very much high|
-|portable|++|it can becaried anywhere|
+|portable|++|it can be carried anywhere|
 |fully automated|++|less manual operation as it is operated through bluetooth|
 
 Design 2:
 
 |objective|given score|justification|
+|---------|-----------|-------------|
 |user friendly|0|datum|
 |cost effective|0|datum|
 |portable|0|datum|
