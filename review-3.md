@@ -56,5 +56,16 @@
 |portable|+|it can be carried everywhere but it is heavy due to 2 arms| 
 |fully automated|++|it is fully automated|
 
+Design 4:
+
+|objective|given score|justification|
+|---------|-----------|-------------|
+|user friendly|0|comparably same as that of datum| 
+|cost effective|--|it is to costly because involvement of motors is more|
+|portable|+|it is portable but little heavy due to 2 arms|
+|fully automated|++|it is fully automated|
+
+
+
 
 
