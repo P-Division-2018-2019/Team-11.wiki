@@ -4,9 +4,11 @@ Design an automated musical bot which should be user friendly and affordable and
 |  inputs  |  outputs  |
 |----------|-----------|
 |Musical tune (entered by user)|Musical tune|
+
+
 |AC (electrical energy)|Sound energy|
 
-## Black box
+## Black box 
 
 
 
@@ -14,9 +16,13 @@ Design an automated musical bot which should be user friendly and affordable and
 
 
 
-
-
-## Functions
+## Functions:
+### 1. The bot can play up to 2 tunes.
+### 2. The bot should be able to identify the keys of element.
+### 3. The movement of the arms should be synchronised.
+### 4. The bot should play for about 1min.
+### 5. After the completion of the tune there should be an indication.
+### 6. The bot should be able to hold the mallet.
 
 
 
