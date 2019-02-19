@@ -56,7 +56,7 @@
 |portable|+|it can be carried everywhere but it is heavy due to 2 arms| 
 |fully automated|++|it is fully automated|
 
-Design 4:
+## Design 4:
 
 |objective|given score|justification|
 |---------|-----------|-------------|
@@ -70,12 +70,12 @@ Design 4:
 ![](https://user-images.githubusercontent.com/46956300/53032992-08452a00-3496-11e9-9af9-90fc649d0c5d.png)
 
 
- Identified list of sub system.
- 1. Accepting the type of tune by user
- 2. Identification of keys
- 3. Number of arms of the bot
- 4. Holding of mallets
- 5. Indication after the end of the tune
+ ## Identified list of sub system.
+ ### 1. Accepting the type of tune by user
+###  2. Identification of keys
+###  3. Number of arms of the bot
+###  4. Holding of mallets
+###  5. Indication after the end of the tune
 
 
 
@@ -94,7 +94,7 @@ Design 4:
 ###  constraints that must be maintained between the sub systems.
 
 
-                                      ## Subsystem 1
+##                                        Subsystem 1
 
 |        |subsystem 2|subsystem 3|subsystem 4|
 |--------|-----------|-----------|-----------|
