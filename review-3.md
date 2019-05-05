@@ -75,7 +75,7 @@
 ###  2. Identification of keys
 ###  3. Number of arms of the bot
 ###  4. Holding of mallets
-###  5. Indication after the end of the tune
+
 
 
 
