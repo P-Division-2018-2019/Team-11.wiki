@@ -13,3 +13,10 @@
 
 
 ## Circuit diagram of each subsystem
+
+
+
+
+
+
+## Bill of materials
