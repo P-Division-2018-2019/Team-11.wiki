@@ -20,6 +20,8 @@
 
 
 ## Bill of materials
+### Subsystem 1
 |Sl no.|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication |
 |------|---------|------------------------------------------|----------------------|-----------------|------------|
 |1|Servo motors(4.1 kg-cm torque)|Plastic gears|Used for the movement of the arms|4|-|
+|2|
