@@ -1,7 +1,7 @@
-# 3D model of each sub system
+##  3D model of each sub system
 
 
 
 
-# Flow chart of each sub system
-Sub system
+##  Flow chart of each sub system
+### Sub system
