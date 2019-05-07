@@ -32,7 +32,7 @@ function chart...
 |------------|------|------|------|
 |entering the type of tune(accepting)|bluetooth|manually|voice recognition|
 |identification of keys|IR sensor|colour detector|dimentional analysis|
-|number of arms|two arm bot|single arm bot|------|
+|number of arms|two arm bot|single arm bot|-------|
 |holding of mallets|screws|end effect|clamps|
 
 
