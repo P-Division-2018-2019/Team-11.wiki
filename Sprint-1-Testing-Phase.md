@@ -5,4 +5,4 @@ In this sprint we were successfully able to complete or build the basic product 
 
 2.The arms were fixed firmly to a wooden plank
 
-3. A pleasant sound was  produced as a result of the mallet being hit to the xylophone.
+3.A pleasant sound was  produced as a result of the mallet being hit to the xylophone.
