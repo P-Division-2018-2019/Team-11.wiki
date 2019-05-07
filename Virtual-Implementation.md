@@ -1,7 +1,3 @@
-##  3D model of each subsystem
-
-##  Flow chart of subsystem1 and 2.
-
 
 ## subsystem 1:Playing the tune / movement
 ## 3D model
