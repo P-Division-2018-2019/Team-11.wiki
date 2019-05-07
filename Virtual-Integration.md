@@ -19,5 +19,8 @@
 
 ### Bill of materials of entire system
 
+![IMG_20190507_211623505](https://user-images.githubusercontent.com/46956300/57313648-a9df2d80-710d-11e9-94cf-2e0e3309d2d2.jpg)
+
+
 
 
