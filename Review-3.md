@@ -72,8 +72,8 @@
 
  ## Identified list of sub system.
  ### 1. Accepting the type of tune by user
-###  2. Identification of keys/movement of arms
-###  3. Holding of mallets
+###  2. Playing the tune/movement of arms
+
 
 
 
@@ -95,12 +95,29 @@
 
 ##                                        Subsystem 1
 
-|        |subsystem 2|subsystem 3|subsystem 4|
-|--------|-----------|-----------|-----------|
-|Material interaction        |             |          |         |
-|energy interaction  |           |             |          |
-|data interaction    |           |              |            |
-|spatial interaction            |           |            |           |
+|        |subsystem 2|
+|--------|-----------|
+|Material interaction|       No      |
+|energy interaction  |       Yes   |
+|data interaction    |       Yes    |      
+|spatial interaction |          No |           
+
+There is energy interaction between the processes of user entering tune and playing the tune. Here AC source is used as energy and Bluetooth signal is taken as data interaction.
+
+                                                                 Musical bot 
+
+	
+
+
+
+
+
+
+	
+
+
+
+
 
 
 
