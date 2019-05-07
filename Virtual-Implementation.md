@@ -7,13 +7,13 @@
 
 
 ##  Flow chart of each subsystem
-### Subsystem 1
+### Subsystem 1(Movement of arms/architecture)
 
 
 
 
 ## Circuit diagram of each subsystem
-
+https://www.circuito.io/app?components=9442,10334,10334,10334,10334,11061
 
 
 
