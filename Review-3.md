@@ -72,9 +72,8 @@
 
  ## Identified list of sub system.
  ### 1. Accepting the type of tune by user
-###  2. Identification of keys
-###  3. Number of arms of the bot
-###  4. Holding of mallets
+###  2. Identification of keys/movement of arms
+###  3. Holding of mallets
 
 
 
