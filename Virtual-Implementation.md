@@ -30,9 +30,19 @@
 |5|2mm screws|-|8|
 |6|m5*25mm|-|8|
 |7|m4*15mm|-|8|
-Subsystem 1:Accepting the tune
-Flowchart
+## Subsystem 1:Accepting the tune
 
+
+
+
+
+
+
+
+
+## subsystem 2:playing the tune / movement
+
+### circuit diagram
 
 
 
