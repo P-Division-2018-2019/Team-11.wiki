@@ -4,8 +4,6 @@
 |  inputs  |  outputs  |
 |----------|-----------|
 |Musical tune (entered by user)|Musical tune|
-
-
 |AC (electrical energy)|Sound energy| 
 
 
@@ -19,8 +17,7 @@
 ### 2. The bot should be able to identify the keys of element.
 ### 3. The movement of the arms should be synchronised.
 ### 4. The bot should play for about 1min.
-### 5. After the completion of the tune there should be an indication.
-### 6. The bot should be able to hold the mallet.
+### 5. The bot should be able to hold the mallet.
 
 function chart...
 
