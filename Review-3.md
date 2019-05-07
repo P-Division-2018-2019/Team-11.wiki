@@ -49,6 +49,8 @@
 
 ## Design 3:
 
+![design 1](https://user-images.githubusercontent.com/46956200/57301582-fff4a680-70f6-11e9-83df-9831b9da1e66.jpg)
+
 |objective|given score|justification|
 |---------|-----------|-------------|
 |user friendly|0|It requires more manual interruption as it has 2 arms .so it is difficult to  synchronise|
