@@ -24,7 +24,6 @@
 
 ## Circuit diagram
 
-
 ![Screenshot (21)](https://user-images.githubusercontent.com/46956300/57310860-2ec74880-7108-11e9-82b9-ad6c3d886711.png)
 
 
