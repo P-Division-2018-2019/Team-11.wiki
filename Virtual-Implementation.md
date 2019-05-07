@@ -25,3 +25,18 @@
 |------|---------|------------------------------------------|----------------------|-----------------|------------|
 |1|Servo motors(4.1 kg-cm torque)|Plastic gears|Used for the movement of the arms|4|-|
 |2|
+
+
+
+
+
+Subsystem 1:Accepting the tune
+Flowchart
+
+
+
+
+
+
+
+
