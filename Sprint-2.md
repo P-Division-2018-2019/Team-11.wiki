@@ -12,6 +12,7 @@ Description of tunes:
 
 ### Interaction
 |                     |sub system |
+|---------------------|-----------|
 |material interactions|no         |
 |energy interactions  |yes        |
 |data intertactions   |yes        |
