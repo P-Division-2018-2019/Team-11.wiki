@@ -16,6 +16,8 @@
 
 ## BOM
 
+![IMG_20190507_204156604](https://user-images.githubusercontent.com/46956300/57312065-74851080-710a-11e9-877f-b757787a643d.jpg)
+
 
 ## Circuit diagram
 
