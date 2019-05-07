@@ -42,6 +42,7 @@
 
 ## Circuit diagram
 
+![circg](https://user-images.githubusercontent.com/46956300/57292787-7639de80-70e0-11e9-813c-9cc54458fb15.jpg)uit dia
 
 
 
