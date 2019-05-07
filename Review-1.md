@@ -42,7 +42,7 @@
  |1|dc motors|Used for the movement of arms to play the Xylophone.|https://youtu.be/LAtPHANEfQo|
  |2|arduino cable|Used to regulate the movement of the arms to generate a tune by Arduino programming.|https://youtu.be/dR3bDDbVw-s|
  |3|IR sensor|Used to detect the key of the instrument to recognize the tune according to the program|https://youtu.be/hcuwsCzCljc|
- |4|breadboard||https://www.youtube.com/watch?v=SVMKtyjULdk|
+ |4|breadboard|designed to work with through hole electronic components |https://www.youtube.com/watch?v=SVMKtyjULdk|
 
 
  ## 1.4 list of objectives
@@ -53,10 +53,10 @@
  |2|The robot should be user friendly|
  |3|The robot should be cost effective|
  |4|The robot should be portable|
- |5|the size of the robot should be 40*25 cm|
+ |5|the size of the robot should be 40*45 cm|
 
 # Problem Definition
-### Design an automated musical bot which should be user friendly and affordable and also should play pleasnt music rather than unpleasant music and it should be portable.the size of the bot should be around 40*25cm.
+### Design an automated musical bot which should be user friendly and affordable and also should play pleasnt music rather than unpleasant music and it should be portable.the size of the bot should be around 40*45cm.
 
 
 ## 1.6 Constraints to the need statement
@@ -75,10 +75,10 @@
 ###  3.To change the musical tune automatically.
 ###  4.The movement of the arms of the bot should sync with the musical tune.
 ###  5.The bot should be able to hold the mallets.
-###  6.After the completion of the tune there should be an indication.
+
 
  ## Problem Definition
- ### Design a musical bot which should play only moderate tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronised with the musical tune such that the frequency should be in a particular range.
+ ### Design a musical bot which should play only moderate tunes and should identify the proper and definite keys of the instrument and change the musical tune automatically. The movement of the arms of the bot should be synchronized with the musical tune such that the frequency should be in a particular range.
 
 ## 1.8 Pair-wise Comparison Chart(PCC)
 
