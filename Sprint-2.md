@@ -32,7 +32,8 @@ Description of tunes:
 
 
 ### Built subsystem photo
-[Uploading New Doc 2019-05-07 11.00.26_1.jpg…]()
+![IMG-20190507-WA0007](https://user-images.githubusercontent.com/46956300/57294256-ab483000-70e4-11e9-841a-601f0823b592.jpg)
+
 
 
 
