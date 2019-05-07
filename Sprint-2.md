@@ -1,7 +1,7 @@
 ## Name : Accepting tune
 
 
-### Plan
+###  Fabrication Plan
  For choice of tune we have designed the user defined function. We have given four different types of tunes so that user can play his/her favourite tune. 
 To implement this idea we have used Bluetooth module HC05. And also we have designed  app(MIT APP)  through which the  user can enter tune. This app is operated through the phone by scanning the required QR code.    
 Description of tunes:
