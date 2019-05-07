@@ -47,7 +47,8 @@
 
 ### circuit diagram
 
-![circuit diag](https://user-images.githubusercontent.com/46956300/57292787-7639de80-70e0-11e9-813c-9cc54458fb15.jpg)
+![Screenshot (19)](https://user-images.githubusercontent.com/46956300/57293455-6a4f1c00-70e2-11e9-8b91-5ebe5d1582dc.png)
+
 
 
 
