@@ -21,15 +21,15 @@
 
 ## Bill of materials
 ### Subsystem 1
-|Sl no.|Part name|Material with which the part is made up of|Description about part|Quantity required|Fabrication |
-|------|---------|------------------------------------------|----------------------|-----------------|------------|
-|1|Servo motors(4.1 kg-cm torque)|Plastic gears|Used for the movement of the arms|4|-|
-|2|
-
-
-
-
-
+|Sl no.|name of the conumable|specification | quantity|
+|------|-------------------------------------------|----------------------|
+|1|high density foam sheet(12mm)|11cm*11cm |2|
+|2|acrylic sheet(3mm)|12cm*7cm|2|
+|3|aluminium angle|5cm|2|
+|4|m4*45mm|-|8|
+|5|2mm screws|-|8|
+|6|m5*25mm|-|8|
+|7|m4*15mm|-|8|
 Subsystem 1:Accepting the tune
 Flowchart
 
