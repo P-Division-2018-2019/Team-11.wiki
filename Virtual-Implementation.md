@@ -22,7 +22,7 @@
 ## Bill of materials
 ### Subsystem 1
 |Sl no.|name of the conumable|specification | quantity|
-|------|-------------------------------------------|----------------------|
+|------|------------------------------------|---------|
 |1|high density foam sheet(12mm)|11cm*11cm |2|
 |2|acrylic sheet(3mm)|12cm*7cm|2|
 |3|aluminium angle|5cm|2|
