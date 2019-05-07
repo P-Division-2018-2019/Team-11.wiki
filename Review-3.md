@@ -104,24 +104,3 @@
 
 There is energy interaction between the processes of user entering tune and playing the tune. Here AC source is used as energy and Bluetooth signal is taken as data interaction.
 
-                                                                 Musical bot 
-
-	
-
-
-
-
-
-
-	
-
-
-
-
-
-
-
-
-
-
-
