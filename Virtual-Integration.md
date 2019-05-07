@@ -6,7 +6,7 @@
 
 ### Circuit diagram for entire system
 
-![Screenshot (11)](https://user-images.githubusercontent.com/46956200/57302892-cf623c00-70f9-11e9-9ac6-92b9368a3d7c.png)
+![Screenshot (21)](https://user-images.githubusercontent.com/46956300/57313348-0d1c9000-710d-11e9-93fe-b51d575c6b9c.png)
 
 
 
