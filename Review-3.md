@@ -31,6 +31,9 @@
 ## Justification
 ## Design 1:
 
+![design 4](https://user-images.githubusercontent.com/46956200/57301752-582ba880-70f7-11e9-9a77-c05631f0ae53.jpg)
+
+
 |objective|given score|justification|
 |---------|-----------|-------------|
 |user friendly|++|it requires less manual interruption|
