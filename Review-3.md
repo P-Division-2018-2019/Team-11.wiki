@@ -42,6 +42,7 @@
 |fully automated|++|less manual operation as it is operated through bluetooth|
 
 ## Design 2:
+![design 2](https://user-images.githubusercontent.com/46956200/57301934-b8224f00-70f7-11e9-9fa0-802c864c006e.jpg)
 
 |objective|given score|justification|
 |---------|-----------|-------------|
