@@ -18,3 +18,6 @@ These are connected to Arduino  using a bread board by male to male wires. And r
 ![IMG-20190507-WA0010](https://user-images.githubusercontent.com/46956300/57294111-370d8c80-70e4-11e9-903f-1ebd9152267d.jpg)
 
 
+
+![IMG-20190507-WA0011](https://user-images.githubusercontent.com/46956300/57294175-750ab080-70e4-11e9-91de-467ce8f49c8b.jpg)
+
