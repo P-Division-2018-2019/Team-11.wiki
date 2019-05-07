@@ -13,7 +13,7 @@
 
 
 ## Circuit diagram of each subsystem
-![](https://www.circuito.io/app?components=9442,10334,10334,10334,10334,11061)
+
 
 
 
