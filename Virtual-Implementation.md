@@ -1,40 +1,11 @@
 ##  3D model of each subsystem
 
+##  Flow chart of subsystem1 and 2.
 
 
+## subsystem 1:Playing the tune / movement
+## 3D model
 
-
-
-
-##  Flow chart of each subsystem
-### Subsystem 1(Movement of arms/architecture)
-
-
-
-
-## Circuit diagram of each subsystem
-
-
-
-
-
-
-## Bill of materials
-### Subsystem 1
-
-
-
-## Subsystem 1:Accepting the tune
-
-
-
-
-
-
-
-
-
-## subsystem 2:playing the tune / movement
 
 ## BOM
 
@@ -44,6 +15,12 @@
 
 ![circg](https://user-images.githubusercontent.com/46956300/57292787-7639de80-70e0-11e9-813c-9cc54458fb15.jpg)uit dia
 
+
+## Subsystem 2:Accepting the tune
+
+## BOM
+
+## Circuit diagram
 
 
 
