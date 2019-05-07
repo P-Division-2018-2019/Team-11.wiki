@@ -32,6 +32,8 @@ Description of tunes:
 
 
 ### Built subsystem photo
+[Uploading New Doc 2019-05-07 11.00.26_1.jpg…]()
+
 
 
 
