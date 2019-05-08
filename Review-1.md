@@ -53,7 +53,7 @@
  |2|The robot should be user friendly|
  |3|The robot should be cost effective|
  |4|The robot should be portable|
- |5|the size of the robot should be 40*45 cm|
+ |5|the size of the robot should be 40*40cm|
 
 # Problem Definition
 ### Design an automated musical bot which should be user friendly and affordable and also should play pleasnt music rather than unpleasant music and it should be portable.the size of the bot should be around 40*45cm.
